@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Online Store - Home</title>
+  <link rel="stylesheet" href="style.css"> <!-- connects to style.css -->
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>🛍️ My Online Store</h1>
+    <p>Welcome to the best online shopping experience!</p>
+  </header>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <section class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product 1">
+      <h3>Product 1</h3>
+      <p class="price">$20</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product 2">
+      <h3>Product 2</h3>
+      <p class="price">$35</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Product 3">
+      <h3>Product 3</h3>
+      <p class="price">$15</p>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+n<!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 My Online Store. All rights reserved.</p>
+  </footer>
+
+  <!-- SIMPLE CART ALERT -->
+  <script>
+    const buttons = document.querySelectorAll("button");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        alert("Item added to cart!");
+      });
+    });
+  </script>
+</body>
+</html>
